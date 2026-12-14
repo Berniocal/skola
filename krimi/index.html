@@ -6,34 +6,56 @@
   <meta name="theme-color" content="#101923">
   <link rel="stylesheet" href="krimi.css">
   <title>Kriminalistická laboratoř | Bernio</title>
+  <style>
+    .menu-link .link-top {display:flex; align-items:start; justify-content:space-between; gap:4px 8px; flex-wrap:wrap; color:inherit; font:inherit}
+    .menu-link .points {display:inline-flex; flex:0 0 auto; align-items:center; border-radius:999px; padding:2px 8px; background:#142130; color:var(--accent); font-size:.78rem; font-weight:700; white-space:nowrap}
+    .list-rules {margin:9px 0 0; padding-inline-start:1.26rem}
+    .list-rules li {margin:4px 0}
+    .subtle {margin-top:11px}
+  </style>
 </head>
 <body>
 <main>
   <header>
     <div class="eyebrow">KRIMINALISTICKÁ LABORATOŘ</div>
     <h1>Reakční doba</h1>
-    <p class="muted">Nejdřív si prohlédni zvukovou stopu z případu. Pak si změř vlastní reakce.</p>
+    <p class="muted">Odečtěte zvukovou stopu a porovnejte ji s vlastními měřeními. Výsledky zapisujte do jednoho protokolu za skupinu.</p>
   </header>
+  <section class="panel" aria-labelledby="protocol">
+    <h2 id="protocol">Protokol pro skupinu</h2>
+    <a class="menu-link" href="protokol-reakcni-doba.pdf" download>Stáhnout protokol (PDF)<span>3 strany A4 · místo pro nejvýš 20 členů skupiny.</span></a>
+  </section>
   <section class="panel" aria-labelledby="evidence">
     <h2 id="evidence">Důkaz z případu</h2>
-    <a class="menu-link" href="reakcni-doba/">Zvuková stopa<span>Záznam z učebny a odečítání časů.</span></a>
+    <a class="menu-link" href="reakcni-doba/"><span class="link-top"><strong>Zvuková stopa</strong><span class="points" aria-label="2 body">2 b</span></span><span>Správně odečtěte všech pět reakčních dob ze záznamu.</span></a>
   </section>
   <section class="panel" aria-labelledby="tests">
     <h2 id="tests">Změř si reakční dobu</h2>
-    <p class="muted">V každé zkoušce potřebuješ pět správných reakcí v řadě.</p>
+    <p class="muted">V každé z těchto tří zkoušek potřebuje každý člen pět správných reakcí v řadě. Do protokolu zapište jen jeho průměr.</p>
     <ol class="menu-list">
-      <li><a class="menu-link" href="vizualni-podnet/">1. Vizuální podnět bez rozhodování<span>Klepni, jakmile se plocha zbarví červeně.</span></a></li>
-      <li><a class="menu-link" href="vizualni-rozhodovani/">2. Vizuální podnět s rozhodováním<span>Vyber tlačítko stejné barvy jako signál.</span></a></li>
-      <li><a class="menu-link" href="zvukovy-podnet/">3. Zvukový podnět<span>Klepni, jakmile uslyšíš pípnutí.</span></a></li>
+      <li><a class="menu-link" href="vizualni-podnet/"><span class="link-top"><strong>1. Vizuální podnět bez rozhodování</strong><span class="points" aria-label="1 bod">1 b</span></span><span>Bod, když úlohu splní všichni členové skupiny.</span></a></li>
+      <li><a class="menu-link" href="vizualni-rozhodovani/"><span class="link-top"><strong>2. Vizuální podnět s rozhodováním</strong><span class="points" aria-label="1 bod">1 b</span></span><span>Bod, když úlohu splní všichni členové skupiny.</span></a></li>
+      <li><a class="menu-link" href="zvukovy-podnet/"><span class="link-top"><strong>3. Zvukový podnět</strong><span class="points" aria-label="1 bod">1 b</span></span><span>Bod, když úlohu splní všichni členové skupiny.</span></a></li>
     </ol>
   </section>
   <section class="panel" aria-labelledby="ruler">
     <h2 id="ruler">Pokus s pravítkem</h2>
-    <a class="menu-link" href="chytani-pravitka/">Chytání pravítka<span>Změř pět drah pádu a vypočítej reakční dobu.</span></a>
+    <a class="menu-link" href="chytani-pravitka/"><span class="link-top"><strong>Chytání pravítka</strong><span class="points" aria-label="1 bod za měření a 1 bod za výpočty">1 + 1 b</span></span><span>1 bod za pět platných měření u každého člena a další bod, když jsou všechny výpočty správně.</span></a>
   </section>
   <section class="panel" aria-labelledby="team">
     <h2 id="team">Skupinová zkouška</h2>
-    <a class="menu-link" href="/reakce/skupina.html">Skupinová reakční doba<span>Až 20 hráčů, očíslovaní smajlíci a kartičky k vytištění.</span></a>
+    <a class="menu-link" href="/reakce/skupina.html"><span class="link-top"><strong>Skupinová reakční doba</strong><span class="points" aria-label="1 bod">1 b</span></span><span>Za bezchybné kolo včetně správného pořadí kartiček. Nezáleží na dosaženém čase.</span></a>
+  </section>
+  <section class="panel" aria-labelledby="score-summary">
+    <h2 id="score-summary">Celkem: 8 bodů za splnění + až 2 body navíc</h2>
+    <p>Za každou z těchto čtyř zkoušek získá nejrychlejší skupina <strong>0,5 bodu</strong> navíc:</p>
+    <ul class="list-rules">
+      <li><strong>Oba vizuální testy dohromady:</strong> porovnává se průměr všech časů z obou testů.</li>
+      <li><strong>Zvukový podnět:</strong> porovnává se průměr časů všech členů.</li>
+      <li><strong>Chytání pravítka:</strong> porovnává se průměr vypočtených časů všech členů, jen při správných výpočtech.</li>
+      <li><strong>Skupinová reakční doba:</strong> porovnává se zobrazený průměr bezchybného kola.</li>
+    </ul>
+    <p class="muted subtle">Za úplné a správné splnění je 8 bodů bez ohledu na rychlost. Nejvýš můžete získat 10 bodů.</p>
   </section>
 </main>
 </body>
