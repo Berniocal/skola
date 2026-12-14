@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101923">
+  <title>Chytání pravítka | Bernio</title>
+  <link rel="stylesheet" href="../krimi.css">
+  <style>
+    .guide-list {padding-inline-start:1.55rem; margin:.65rem 0 0;}
+    .guide-list li {margin:.55rem 0; padding-inline-start:.12rem;}
+    .drawings {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin:14px 0;}
+    .drawings figure {margin:0; border:1px solid var(--edge); border-radius:11px; background:var(--bg); padding:10px;}
+    .drawings svg {display:block; width:100%; height:auto;}
+    .drawings figcaption {color:var(--muted); font-size:.84rem; margin:3px 4px 2px;}
+    .print-button {margin-top:5px;}
+    .formula {font-size:clamp(1.05rem,5vw,1.3rem); color:var(--accent); margin:7px 0; padding:6px 11px; border-left:2px solid var(--accent); background:var(--bg); border-radius:0 6px 6px 0; font-variant-numeric:tabular-nums;}
+    .unit {white-space:nowrap;}
+    .example {margin-top:12px;}
+    summary {cursor:pointer; color:var(--accent); display:list-item; padding:9px 0; font-weight:650;}
+    summary:focus-visible {outline:3px solid var(--accent); outline-offset:3px;}
+    .paper-template {display:none;}
+    @media(max-width:600px) {.drawings {grid-template-columns:1fr;}.drawings svg {max-width:390px; margin-inline:auto;}}
+    @page {size:A4 portrait; margin:12mm;}
+    @media print {
+      :root {color-scheme:light;}
+      body {background:white;color:#111;}
+      main {display:none;}
+      .paper-template {display:block;}
+      .paper-template h1 {margin:0 0 2mm; font-size:23pt;}
+      .paper-template p {font-size:11pt;}
+      .paper-template svg {display:block; width:100%; height:auto; margin:20mm 0 5mm;}
+    }
+  </style>
+</head>
+<body>
+<main>
+  <a class="back" href="../">← Zpět do rozcestníku Krimi</a>
+  <header>
+    <div class="eyebrow">KRIMINALISTICKÁ LABORATOŘ</div>
+    <h1>Chytání pravítka</h1>
+    <p class="muted">Dvojice · dlouhé pravítko (ideálně 50 cm nebo delší) · tři značky u hrany stolu</p>
+  </header>
+
+  <section class="panel" aria-labelledby="setup">
+    <h2 id="setup">Příprava pokusu</h2>
+    <ol class="guide-list">
+      <li>Na papír udělejte vedle sebe tři značky, případně použijte vytištěnou šablonu. Papír dejte k hraně stolu. Chytající položí ruce na krajní značky a prsty nechá kousek přes hranu, připravené sevřít pravítko z obou stran.</li>
+      <li>Druhý drží pravítko svisle za horní konec těsně před prostřední značkou. <strong>Nulu na stupnici zarovnejte s horní hranou stolu.</strong> Pravítko se stolu ani rukou před puštěním nedotýká.</li>
+    </ol>
+
+    <div class="drawings">
+      <figure>
+        <svg viewBox="0 0 340 177" role="img" aria-labelledby="top-title top-desc" xmlns="http://www.w3.org/2000/svg">
+          <title id="top-title">Pohled shora na značky a ruce</title>
+          <desc id="top-desc">Krajní značky jsou pro levou a pravou ruku, prostřední je pro pravítko u hrany stolu. Prsty přesahují přes hranu.</desc>
+          <rect x="7" y="15" width="326" height="117" rx="8" fill="#243548" stroke="#688097"/>
+          <path d="M37 39H303V132H37Z" fill="#182431" stroke="#7290a5" stroke-dasharray="4 4"/>
+          <text x="170" y="30" text-anchor="middle" fill="#c6d6e5" font-size="12">Pohled shora</text>
+          <g fill="#183342" stroke="#8fd0dc" stroke-width="2">
+            <ellipse cx="92" cy="99" rx="26" ry="24" stroke-dasharray="4 3"/>
+            <ellipse cx="248" cy="99" rx="26" ry="24" stroke-dasharray="4 3"/>
+          </g>
+          <g fill="#c79764" stroke="#f1c393" stroke-width="1.25" stroke-linejoin="round">
+            <path d="M76 90h24q9 0 13 9l8 13 13 10q5 5 1 9-4 3-10-1l-11-7 4 22q1 7-5 8-5 1-7-6l-4-15-1 18q-1 6-7 6-5 0-5-7l-2-17-2 14q-1 6-7 5-5-1-4-8l1-23-3-15q-2-11 4-15z"/>
+            <path transform="translate(340 0) scale(-1 1)" d="M76 90h24q9 0 13 9l8 13 13 10q5 5 1 9-4 3-10-1l-11-7 4 22q1 7-5 8-5 1-7-6l-4-15-1 18q-1 6-7 6-5 0-5-7l-2-17-2 14q-1 6-7 5-5-1-4-8l1-23-3-15q-2-11 4-15z"/>
+          </g>
+          <path d="M170 100v32M160 112h20" stroke="#f1b965" stroke-width="2"/>
+          <path d="M7 132h58m58 0h94m58 0h58" stroke="#aab9c8" stroke-width="1.5"/>
+          <rect x="157" y="134" width="26" height="7" rx="1" fill="#f1b965" stroke="#101923" stroke-width="1.5"/>
+          <path d="M170 143v12" fill="none" stroke="#f1b965"/>
+          <g fill="#eef2f8" text-anchor="middle" font-size="13">
+            <text x="92" y="70">Levá ruka</text>
+            <text x="248" y="70">Pravá ruka</text>
+            <text x="170" y="169">Pravítko u hrany</text>
+          </g>
+        </svg>
+        <figcaption>Tři značky: ruce na krajích, pravítko uprostřed těsně před hranou.</figcaption>
+      </figure>
+
+      <figure>
+        <svg viewBox="0 0 340 177" role="img" aria-labelledby="side-title side-desc" xmlns="http://www.w3.org/2000/svg">
+          <title id="side-title">Nastavení nuly a odečtení dráhy pádu</title>
+          <desc id="side-desc">Před puštěním je nula u horní hrany stolu. Po zachycení se na stupnici ve výšce téže hrany odečítá dráha h.</desc>
+          <g fill="#eef2f8" text-anchor="middle" font-size="13">
+            <text x="86" y="19">Před puštěním</text><text x="258" y="19">Po zachycení</text>
+          </g>
+          <path d="M171 29v137" stroke="#344252"/>
+          <path d="M17 107h65v11H17zM185 107h65v11h-65z" fill="#688097"/>
+          <path d="M17 107H152M185 107h137" stroke="#8fd0dc" stroke-width="1.4" stroke-dasharray="5 3"/>
+          <rect x="91" y="31" width="27" height="82" rx="3" fill="#f1b965"/>
+          <rect x="259" y="68" width="27" height="82" rx="3" fill="#f1b965"/>
+          <g stroke="#684724" stroke-width="1.5">
+            <path d="M91 39h11m-11 8h7m-7 7h7m-7 8h11m-11 7h7m-7 8h7m-7 7h11m-11 8h7m-7 7h7m-7 8h15"/>
+            <path d="M259 76h11m-11 8h7m-7 7h7m-7 8h11m-11 8h15m-15 7h7m-7 7h11m-11 8h7m-7 7h7m-7 8h15"/>
+          </g>
+          <g fill="#0b1720" font-weight="700" font-size="11">
+            <text x="108" y="105">0</text><text x="276" y="105">h</text><text x="276" y="144">0</text>
+          </g>
+          <path d="M127 70v27m-4-6 4 6 4-6M298 108v36m-4-30 4-6 4 6m-8 24 4 6 4-6" fill="none" stroke="#f1b965" stroke-width="1.8"/>
+          <g fill="#c6d6e5" text-anchor="middle" font-size="12">
+            <text x="51" y="135">Hrana stolu</text><text x="252" y="169">Odečti u stejné hrany</text>
+          </g>
+        </svg>
+        <figcaption>Ve výšce horní hrany nejdřív nastav nulu a po zachycení tam odečti <i>h</i>.</figcaption>
+      </figure>
+    </div>
+
+    <button class="print-button" type="button" id="print-marks">Vytisknout tři značky</button>
+  </section>
+
+  <section class="panel" aria-labelledby="measure">
+    <h2 id="measure">Pět měření</h2>
+    <ol class="guide-list">
+      <li>Držící uvolní pravítko po různě dlouhé pauze, bez odpočítávání a bez postrčení. Chytající ho sevře oběma rukama, jakmile se začne pohybovat.</li>
+      <li>Po chycení s pravítkem nehýbejte. Na stupnici ve výšce horní hrany stolu odečtěte dráhu pádu <i>h</i> a zapište ji v centimetrech. Pokud chytající stiskne ruce před puštěním nebo pravítko nezachytí, pokus zopakujte.</li>
+      <li>Stejný člověk chytá, dokud nemá <strong>pět platných hodnot</strong>. Pokud měříte i druhého člena dvojice, role si pak vyměňte a jeho hodnoty zapisujte zvlášť.</li>
+    </ol>
+  </section>
+
+  <section class="panel" aria-labelledby="calc">
+    <h2 id="calc">Výpočet reakční doby</h2>
+    <p>Sečti pět naměřených drah a vyděl je pěti. Průměrnou dráhu <i>h̄</i> převeď z centimetrů na metry.</p>
+    <div class="formula">h̄ = (h₁ + h₂ + h₃ + h₄ + h₅) / 5</div>
+    <p>Použij vztah pro volný pád z klidu a vyjádři čas <i>t</i>:</p>
+    <div class="formula">h = ½ · g · t²<br>t² = 2h / g<br>t = √(2h / g)</div>
+    <p>Za <i>g</i> dosaď <strong class="unit">9,81 m/s²</strong> a za <i>h</i> dosaď průměrnou dráhu <i>h̄</i> v metrech. Výsledný odhad reakční doby uveď v sekundách.</p>
+    <details class="example">
+      <summary>Ukázkový výpočet</summary>
+      <p>Naměřené dráhy: 18 cm, 19 cm, 20 cm, 21 cm a 22 cm.</p>
+      <p>Průměrná dráha je 20 cm = 0,20 m.</p>
+      <div class="formula">t = √(2 · 0,20 / 9,81) ≐ <span class="unit">0,202 s</span></div>
+    </details>
+  </section>
+</main>
+
+<section class="paper-template" aria-label="Šablona tří značek k vytištění">
+  <h1>Chytání pravítka: tři značky</h1>
+  <p>Zastřihni papír podél spodní čáry v obrázku a zarovnej ji s hranou stolu. Ruce patří na krajní značky. Pravítko drž svisle před prostřední značkou.</p>
+  <svg viewBox="0 0 700 253" role="img" aria-label="Levá ruka, pravítko na hraně stolu a pravá ruka" xmlns="http://www.w3.org/2000/svg">
+    <g fill="none" stroke="#242424" stroke-width="2">
+      <circle cx="127" cy="130" r="52"/><circle cx="573" cy="130" r="52"/>
+      <path d="M101 130h52m-26-26v52m420-26h52m-26-26v52"/>
+      <path d="M350 175v56m-19-37h38" stroke-width="3"/>
+      <path d="M0 231h700" stroke-dasharray="8 5"/>
+    </g>
+    <g font-family="system-ui,sans-serif" fill="#111" text-anchor="middle" font-size="23">
+      <text x="127" y="53">Levá ruka</text><text x="573" y="53">Pravá ruka</text>
+      <text x="350" y="154">Pravítko</text>
+      <text x="350" y="251" font-size="16">Horní hrana stolu • nula na stupnici sem</text>
+    </g>
+  </svg>
+</section>
+<script>
+  document.getElementById('print-marks').addEventListener('click', () => window.print());
+</script>
+</body>
+</html>
