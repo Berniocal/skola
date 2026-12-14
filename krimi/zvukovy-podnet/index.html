@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101923">
+  <link rel="stylesheet" href="../krimi.css">
+  <script defer src="../reakce.js"></script>
+  <title>Zvukový podnět | Kriminalistická laboratoř</title>
+</head>
+<body data-mode="audio">
+<main>
+  <a class="back" href="../">← Zpět do laboratoře</a>
+  <header>
+    <div class="eyebrow">KRIMINALISTICKÁ LABORATOŘ / ZKOUŠKA 03</div>
+    <h1>Zvukový podnět</h1>
+    <p>Zapni si zvuk. Jakmile uslyšíš pípnutí, klepni do velké plochy. Na obrazovce se při pípnutí nic nezmění.</p>
+  </header>
+  <section id="test-panel" class="panel" aria-label="Měření">
+    <div class="status-row" id="status-row">
+      <p class="state-text" id="status" role="status">Až budeš připravený, spusť měření.</p>
+      <span class="streak" id="streak">0 / 5 v řadě</span>
+    </div>
+    <button id="start" class="primary" type="button">Spustit měření</button>
+    <div id="arena" class="arena" hidden>
+        <button type="button" class="hit-area" data-choice="hit"><span id="cue">Reagovat</span></button>
+    </div>
+    <p class="muted">Předčasné klepnutí zruší celou sérii. Pro výsledek potřebuješ pět správných reakcí za sebou.</p>
+  </section>
+  <section id="results" class="panel" aria-labelledby="results-title" hidden>
+    <h2 id="results-title" tabindex="-1">Posledních pět správných reakcí</h2>
+    <table class="measurements" aria-label="Pět reakcí v pořadí měření">
+      <thead><tr><th scope="col">Pokus</th><th scope="col">Reakční doba</th></tr></thead>
+      <tbody id="times"></tbody>
+      <tfoot><tr><th scope="row">Průměr</th><td id="average"></td></tr></tfoot>
+    </table>
+    <p>Hotovo. Výsledek si můžeš jít nechat zapsat.</p>
+    <button id="continue" class="primary" type="button">Pokračovat</button>
+    <p class="muted">Další správná reakce nahradí nejstarší z těchto pěti. Pokud uděláš chybu, žádný z těchto časů se do nového výsledku nepočítá. Musíš zvládnout pět správných reakcí znovu za sebou.</p>
+  </section>
+  <noscript><p>Pro měření je potřeba zapnout JavaScript v prohlížeči.</p></noscript>
+</main>
+</body>
+</html>
