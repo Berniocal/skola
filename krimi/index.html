@@ -12,19 +12,21 @@
     .list-rules {margin:9px 0 0; padding-inline-start:1.26rem}
     .list-rules li {margin:4px 0}
     .subtle {margin-top:11px}
+    .header-tools {display:flex; align-items:center; justify-content:space-between; gap:8px;}
+    .protocol-download {display:inline-flex; min-height:44px; align-items:center; flex:0 0 auto; padding:4px 10px; border:1px solid var(--edge); border-radius:8px; background:#1d2c3b; color:var(--ink); text-decoration:none; font-size:.8rem; font-weight:680; white-space:nowrap;}
+    .protocol-download:hover {border-color:var(--accent); color:var(--accent);}
   </style>
 </head>
 <body>
 <main>
   <header>
-    <div class="eyebrow">KRIMINALISTICKÁ LABORATOŘ</div>
+    <div class="header-tools">
+      <div class="eyebrow">KRIMINALISTICKÁ LABORATOŘ</div>
+      <a class="protocol-download" href="protokol-reakcni-doba.pdf?v=pocty" download aria-label="Stáhnout skupinový protokol (PDF)">Protokol PDF</a>
+    </div>
     <h1>Reakční doba</h1>
     <p class="muted">Odečtěte zvukovou stopu a porovnejte ji s vlastními měřeními. Výsledky zapisujte do jednoho protokolu za skupinu.</p>
   </header>
-  <section class="panel" aria-labelledby="protocol">
-    <h2 id="protocol">Protokol pro skupinu</h2>
-    <a class="menu-link" href="protokol-reakcni-doba.pdf" download>Stáhnout protokol (PDF)<span>3 strany A4 · místo pro nejvýš 20 členů skupiny.</span></a>
-  </section>
   <section class="panel" aria-labelledby="evidence">
     <h2 id="evidence">Důkaz z případu</h2>
     <a class="menu-link" href="reakcni-doba/"><span class="link-top"><strong>Zvuková stopa</strong><span class="points" aria-label="2 body">2 b</span></span><span>Správně odečtěte všech pět reakčních dob ze záznamu.</span></a>
